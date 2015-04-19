@@ -18,7 +18,13 @@ All done!
 Now that you have a fork of the project, copy the URL for the repository (just below the sidebar on the right) and clone the project using Git:
 ```shell
 $ cd to/some/directory
-$ git clone https://github.com/<your-github-username>/TakeMeAway
+$ git clone git@github.com:<your-github-username>/TakeMeAway.git
+```
+
+You also need to configure remote to point to the main project repository in order to get latest updates. (This will be required at a later stage when submitting your features)
+
+```shell
+$ git remote add upstream git@github.com:AgileVentures/TakeMeAway.git
 ```
 
 ### Step 2: Install Project dependencies
