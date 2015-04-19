@@ -1,7 +1,43 @@
+[pivotal]: https://www.pivotaltracker.com/n/projects/1321640
+
 ### Start a new feature
 
-<add some content here>
+When you're assigned a task on [Pivotal Tracker][pivotal], before you start writing code you must create a feature branch for the feature you're about to implement.
 
-### Submitting a Pull Request (PR)
+```shell
+$ cd /path/to/project
+$ git checkout -b name-of-your-feature
+```
 
-<add some content here>
+Once you complete your task, commit your work and push your branch to your own copy of the repository on GitHub.
+
+
+### Prepare and Submit a Pull Request (PR)
+
+1. Preparation
+
+  Once you complete your task, make sure you have the latest changes from `upstream`. You should do the following from your feature branch.
+
+  ```shell
+  $ git fetch upstream
+  $ git pull upstream develop
+  ```
+
+  Every time you pull from upstream you want to make sure all test are still green. This is just a precaution measure to identify and isolate problems that may have been caused from the merge at an early stage, then deal with them right away.
+
+  ```shell
+  $ bundle exec rspec
+  $ bundle exec cucumber
+  ```
+
+  If everything looks good, you can push to your repository on GitHub
+
+  ```shell
+  $ git push origin
+  ```
+
+
+2. Submit a PR
+
+  Head over to you repository on GitHub then move to your feature branch. 
+  ...to be continued
