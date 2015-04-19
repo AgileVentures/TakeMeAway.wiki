@@ -14,30 +14,31 @@ Once you complete your task, commit your work and push your branch to your own c
 
 ### Prepare and Submit a Pull Request (PR)
 
-1. Preparation
+##### 1. Preparation
 
-  Once you complete your task, make sure you have the latest changes from `upstream`. You should do the following from your feature branch.
+Once you complete your task, make sure you have the latest changes from `upstream`. You should do the following from your feature branch.
 
-  ```shell
-  $ git fetch upstream
-  $ git pull upstream develop
-  ```
+```shell
+$ git fetch upstream
+$ git pull upstream develop
+```
 
-  Every time you pull from upstream you want to make sure all test are still green. This is just a precaution measure to identify and isolate problems that may have been caused from the merge at an early stage, then deal with them right away.
+Every time you pull from upstream you want to make sure all test are still green. This is just a precaution measure to identify and isolate problems that may have been caused from the merge at an early stage, then deal with them right away.
 
-  ```shell
-  $ bundle exec rspec
-  $ bundle exec cucumber
-  ```
+```shell
+$ bundle exec rspec
+$ bundle exec cucumber
+```
 
-  If everything looks good, you can push to your repository on GitHub
+If everything looks good, you can push to your repository on GitHub
 
-  ```shell
-  $ git push origin
-  ```
+```shell
+$ git push origin 
+```
 
 
-2. Submit a PR
+##### 2. Submit a PR
 
-  Head over to you repository on GitHub then move to your feature branch. 
-  ...to be continued
+Head over to you repository on GitHub then move to your feature branch. 
+ 
+...to be continued
