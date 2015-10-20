@@ -20,7 +20,7 @@ Once you complete your task, make sure you have the latest changes from `upstrea
 
 ```shell
 $ git fetch upstream
-$ git pull upstream develop
+$ git merge upstream develop
 ```
 
 Every time you pull from upstream you want to make sure all test are still green. This is just a precaution measure to identify and isolate problems that may have been caused from the merge at an early stage, then deal with them right away.
